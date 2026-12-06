@@ -3,7 +3,8 @@
 <img width="241" height="241" alt="AppIcon" src="https://github.com/user-attachments/assets/aecbdeb4-5fc7-4f77-b4b1-908c5e0626d0" />
 
 # Antimatter
-A modern, lightweight and absurdly optimized Python IDE written in **Python and PyQT6**
+A modern, lightweight and absurdly optimized Python IDE written in **Python and PyQT6**.
+
 This is the flathub version of [the OG project](https://github.com/ComicalSoftwares/Antimatter/)
 </div>
 
