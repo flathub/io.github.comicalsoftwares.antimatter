@@ -21,8 +21,8 @@
             "buildsystem": "simple",
             "build-commands": [
                 "mkdir -p /app/lib/antimatter /app/bin /app/share/applications /app/share/metainfo /app/share/icons/hicolor/512x512/apps",
-                "cp -r src/*.py src/AppIcon.png src/assets src/about.txt /app/lib/antimatter/",
-                "install -Dm755 wrapper /app/bin/antimatter",
+                "cp -r src/*.py src/AppIcon.png src/assets src/locales src/about.txt /app/lib/antimatter/",
+                "install -Dm755 app_wrapper /app/bin/antimatter",
                 "install -Dm644 Flatpak/io.github.comicalsoftwares.antimatter.desktop /app/share/applications/io.github.comicalsoftwares.antimatter.desktop",
                 "install -Dm644 Flatpak/io.github.comicalsoftwares.antimatter.metainfo.xml /app/share/metainfo/io.github.comicalsoftwares.antimatter.metainfo.xml",
                 "install -Dm644 src/AppIcon.png /app/share/icons/hicolor/512x512/apps/io.github.comicalsoftwares.antimatter.png"
@@ -31,8 +31,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/ComicalSoftwares/Antimatter.git",
-                    "tag": "2.0",
-                    "commit": "9316c2539864375821596f4e213a5044b631b6a1"
+                    "tag": "2.1",
+                    "commit": "cb34bc7dc512e2071fd3af65846437e96b232a4a"
                 }
             ]
         }
